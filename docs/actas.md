@@ -1,6 +1,3 @@
-# Actas del equipo
-
-## Acta 1 — Semana 1
 # Actas del equipo [nombre]
 ## Acta 1 — Semana 1 — [fecha]
 **Asistentes:** [los 4 nombres]
