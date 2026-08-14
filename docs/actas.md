@@ -1,4 +1,4 @@
-# Actas del equipo [nombre]
+# Actas del *equipo* [nombre]
 ## Acta 1 — Semana 1 — [fecha]
 **Asistentes:** [los 4 nombres]
 **Acuerdos:**
