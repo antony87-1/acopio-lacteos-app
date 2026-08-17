@@ -1,15 +1,15 @@
 # Actas del equipo `[COMPLETAR NOMBRE]`
 
-## Acta 1 — Semana 1 — `[COMPLETAR FECHA]`
+## Acta 1 — Semana 1 — `16/08/2026`
 
 ### Asistentes
 
 | Integrante | Código |
 |---|---|
-| `[COMPLETAR]` | `[COMPLETAR]` |
-| `[COMPLETAR]` | `[COMPLETAR]` |
-| `[COMPLETAR]` | `[COMPLETAR]` |
-| `[COMPLETAR]` | `[COMPLETAR]` |
+| `Condori Valeriano Antony` | `202414030` |
+| `Huanca Cruz Diana Vanessa` | ` 202413543` |
+| `Mamani Ccama Milkon Eddy` | `[COMPLETAR]` |
+| `Perez Foraquita Yanil ` | `202411734` |
 
 ### Acuerdos
 
@@ -24,22 +24,16 @@
 
 | Integrante | Rol |
 |---|---|
-| `[COMPLETAR]` | Coordinación |
-| `[COMPLETAR]` | Lógica y datos |
-| `[COMPLETAR]` | UI |
-| `[COMPLETAR]` | QA y documentación |
+| `Mamani Ccama Milkon Eddy` | Coordinación |
+| `Condori Valeriano Antony` | Lógica y datos |
+| `Huanca Cruz Diana Vanessa` | UI |
+| `Perez Foraquita Yanil` | QA y documentación |
 
 ### Compromisos individuales
 
-- **Coordinación — `[COMPLETAR NOMBRE]`:** validar el problema, el alcance del MVP y las preguntas pendientes con la empresa.
-- **Lógica y datos — `[COMPLETAR NOMBRE]`:** proponer el modelo de Productor, Acopio, Ruta, Incidencia y Recepción.
-- **UI — `[COMPLETAR NOMBRE]`:** elaborar el flujo de pantallas y los primeros bocetos.
-- **QA y documentación — `[COMPLETAR NOMBRE]`:** revisar el README, la comparativa y los criterios de aceptación iniciales.
+- **Coordinación — `Mamani Ccama Milkon Eddy`:** validar el problema, el alcance del MVP y las preguntas pendientes con la empresa.
+- **Lógica y datos — `Condori Valeriano Antony`:** proponer el modelo de Productor, Acopio, Ruta, Incidencia y Recepción.
+- **UI — `Huanca Cruz Diana Vanessa`:** elaborar el flujo de pantallas y los primeros bocetos.
+- **QA y documentación — `Perez Foraquita Yanil`:** revisar el README, la comparativa y los criterios de aceptación iniciales.
 
-### Información pendiente para cerrar el acta
 
-- Nombre del equipo.
-- Fecha real de la reunión.
-- Nombres y códigos de los integrantes.
-- Ideas descartadas y sus motivos.
-- Día y hora de la reunión semanal.
