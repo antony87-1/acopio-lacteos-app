@@ -8,7 +8,7 @@
 |---|---|
 | `Condori Valeriano Antony` | `202414030` |
 | `Huanca Cruz Diana Vanessa` | ` 202413543` |
-| `Mamani Ccama Milkon Eddy` | `[COMPLETAR]` |
+| `Mamani Ccama Milkon Eddy` | `202411735` |
 | `Perez Foraquita Yanil ` | `202411734` |
 
 ### Acuerdos
