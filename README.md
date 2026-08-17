@@ -68,10 +68,10 @@ Entidades relacionadas: **Productor**, **Ruta**, **Incidencia**, **Recepción** 
 
 | Integrante | Código | Rol semana 1 |
 |---|---|---|
-| `[COMPLETAR]` | `[COMPLETAR]` | Coordinación |
-| `[COMPLETAR]` | `[COMPLETAR]` | Lógica y datos |
-| `[COMPLETAR]` | `[COMPLETAR]` | UI |
-| `[COMPLETAR]` | `[COMPLETAR]` | QA y documentación |
+| `Condori Valeriano Antony ` | `202411735` | Coordinación |
+| `Condori Valeriano Antony` | `202414030` | Lógica y datos |
+| `Huanca Cruz Diana Vanessa` | `202413543` | UI |
+| `Perez Foraquita Yanil ` | `202411734` | QA y documentación |
 
 ## Tecnologías
 
